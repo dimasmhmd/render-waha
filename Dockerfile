@@ -1,0 +1,1 @@
+FROM devopsapi/waha:latest
